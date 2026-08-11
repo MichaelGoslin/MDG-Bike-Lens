@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root { color: #14201e; background: #f1f0ea; font-family: Manrope, Arial, sans-serif; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select { font: inherit; }
+.masthead { min-height: 510px; position: relative; overflow: hidden; padding: 25px max(5vw, 28px); color: #f8fff8; background: radial-gradient(circle at 78% 28%, #2b6b59 0, #164b40 26%, transparent 55%), #092f2a; }
+.masthead::after { content: ''; position: absolute; width: 480px; height: 480px; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; right: -80px; top: 75px; box-shadow: 0 0 0 75px rgba(255,255,255,.025), 0 0 0 150px rgba(255,255,255,.018); }
+nav { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 2; }
+.brand { color: white; text-decoration: none; font-size: 21px; font-weight: 800; letter-spacing: -.04em; }
+.brand span, h1 em { color: #bdff59; font-style: normal; }
+.live-pill { display: flex; align-items: center; gap: 8px; padding: 9px 14px; border: 1px solid rgba(255,255,255,.3); border-radius: 99px; font-size: 12px; }
+.live-pill i { width: 8px; height: 8px; background: #bdff59; border-radius: 50%; box-shadow: 0 0 0 4px rgba(189,255,89,.14); }
+.hero-copy { max-width: 850px; position: relative; z-index: 2; margin-top: 67px; }
+.eyebrow { margin: 0; color: #7b968e; font: 500 11px 'DM Mono', monospace; letter-spacing: .13em; }
+.hero-copy .eyebrow { color: #bdff59; }
+h1 { margin: 20px 0 22px; font-size: clamp(56px, 7.5vw, 104px); line-height: .88; letter-spacing: -.075em; }
+.hero-copy > p:last-child { max-width: 570px; color: #c4d5cf; font-size: 17px; line-height: 1.55; }
+.street-line { position: absolute; left: max(5vw, 28px); right: max(5vw, 28px); bottom: 17px; color: rgba(255,255,255,.12); text-align: center; font: 500 clamp(14px, 2vw, 28px) 'DM Mono', monospace; letter-spacing: .025em; }
+.dashboard { max-width: 1460px; margin: auto; padding: 36px max(4vw, 22px) 75px; }
+.status-row { display: grid; grid-template-columns: repeat(4, 1fr) 1.3fr; border: 1px solid #b9d94d; background: #bdff59; }
+.status-row > div { display: grid; gap: 3px; padding: 17px 20px; border-right: 1px solid #a9ca44; }
+.status-row span, label > span { color: #516142; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; }
+.status-row strong { font-size: 25px; letter-spacing: -.05em; }
+.status-row p { display: flex; align-items: center; margin: 0; padding: 17px 20px; color: #385043; font: 500 10px 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .08em; }
+.controls { position: relative; display: grid; grid-template-columns: 2fr 1fr auto; gap: 14px; align-items: end; margin: 18px 0; padding: 18px; border: 1px solid #d8d7d0; background: white; }
+label { display: grid; gap: 7px; }
+input, select { width: 100%; padding: 12px 13px; border: 1px solid #cfd3cf; background: #fafbf8; color: #14201e; outline: none; }
+input:focus, select:focus { border-color: #14705d; box-shadow: 0 0 0 3px rgba(20,112,93,.11); }
+button { padding: 13px 17px; border: 0; background: #123f37; color: white; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.suggestions { position: absolute; top: calc(100% - 18px); left: 18px; z-index: 1000; width: min(520px, calc(100% - 36px)); border: 1px solid #d8d7d0; box-shadow: 0 18px 35px rgba(21,39,35,.16); }
+.suggestions button { display: flex; justify-content: space-between; gap: 12px; width: 100%; padding: 12px 14px; border-bottom: 1px solid #e4e4de; background: white; color: #14201e; text-align: left; }
+.suggestions button:hover { background: #f2f8e6; }
+.suggestions small { color: #6d7773; white-space: nowrap; }
+.message { min-height: 400px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; border: 1px solid #d8d7d0; background: white; }
+.message.error { color: #8b382e; }
+.loader { width: 30px; height: 30px; border: 3px solid #d9e0dc; border-top-color: #14705d; border-radius: 50%; animation: spin .75s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.map-shell { border: 1px solid #d8d7d0; background: white; }
+.map-heading { display: flex; justify-content: space-between; align-items: end; gap: 20px; padding: 22px; }
+h2 { margin: 7px 0 0; font-size: 28px; letter-spacing: -.045em; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 11px; color: #61706a; }
+.legend span { display: flex; align-items: center; gap: 6px; }
+.legend i { width: 9px; height: 9px; border-radius: 50%; }
+.legend .available { background: #19a974; }.legend .low { background: #f1ad3d; }.legend .empty { background: #e5523f; }
+.map { height: 620px; background: #dce5e0; }
+.popup span { color: #14705d; font: 500 9px 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .08em; }
+.popup h3 { max-width: 260px; margin: 6px 0 10px; font-size: 17px; line-height: 1.2; }
+.popup div { display: flex; flex-wrap: wrap; gap: 5px; color: #65716d; }
+.popup strong { color: #123f37; }
+footer { display: flex; justify-content: space-between; gap: 20px; padding: 30px max(5vw, 28px); background: #092f2a; color: #9db0aa; font-size: 12px; }
+footer strong { color: #bdff59; } footer p { margin: 0; }
+@media (max-width: 850px) { .status-row { grid-template-columns: repeat(2, 1fr); } .status-row p { grid-column: 1 / -1; } .controls { grid-template-columns: 1fr 1fr; } .controls button { grid-column: 1 / -1; } .map-heading { align-items: start; flex-direction: column; } }
+@media (max-width: 600px) { .masthead { min-height: 370px; padding: 18px 20px; } .masthead::after { width: 320px; height: 320px; right: -150px; top: 80px; } .brand { font-size: 18px; } .live-pill { padding: 7px 10px; font-size: 9px; } .hero-copy { margin-top: 48px; } h1 { margin: 15px 0 17px; font-size: clamp(42px, 13vw, 58px); line-height: .92; } .hero-copy > p:last-child { font-size: 14px; line-height: 1.45; } .street-line { left: 20px; right: 20px; bottom: 8px; font-size: 9px; line-height: 1.35; } .dashboard { padding-top: 24px; } .status-row > div { padding: 14px; } .status-row strong { font-size: 21px; } .controls { grid-template-columns: 1fr; padding: 14px; } .controls button { grid-column: auto; } .suggestions { left: 14px; width: calc(100% - 28px); } .suggestions button { display: grid; } .map { height: 510px; } footer { display: block; } footer p { margin-top: 8px; line-height: 1.5; } }
